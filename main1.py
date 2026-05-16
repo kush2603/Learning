@@ -1,3 +1,3 @@
 print("Hello world")
-This is statement1
-This is statement2
+This is sentence
+This is statement5
